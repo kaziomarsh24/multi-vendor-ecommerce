@@ -12,9 +12,7 @@
 /resources/js/wayfinder
 /vendor
 .DS_Store
-.env
 .env.backup
-.env.production
 .phpactor.json
 .phpunit.result.cache
 docker-compose.override.yml
@@ -27,5 +25,5 @@ yarn-error.log
 /.fleet
 /.idea
 /.nova
-/.vscode
 /.zed
+config.bat
